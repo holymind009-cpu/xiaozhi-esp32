@@ -21,9 +21,9 @@ typedef struct {
     const void *data;
     size_t data_bytes;
     unsigned int delay_ms;
-} gc9a01_lcd_init_cmd_t;
+} gc9107_lcd_init_cmd_t;
 
-static const gc9a01_lcd_init_cmd_t gc9107_lcd_init_cmds[] = {
+static const gc9107_lcd_init_cmd_t gc9107_lcd_init_cmds[] = {
     {0xEF, (uint8_t[]){0x00}, 1, 0},
     {0xEB, (uint8_t[]){0x14}, 1, 0},
     {0xFE, (uint8_t[]){0x00}, 0, 0},
