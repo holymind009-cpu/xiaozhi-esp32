@@ -136,9 +136,6 @@ choice BOARD_TYPE
         Select the physical board hardware implementation.
         The OTA board type and firmware variant name are configured separately.
 
-       config BOARD_TYPE_SILVA_C3
-        bool "Silva C3"
-        depends on IDF_TARGET_ESP32C3 
     config BOARD_TYPE_ATK_DNESP32S3
         bool "Alientek ATK-DNESP32S3 Development Board (正点原子)"
         depends on IDF_TARGET_ESP32S3
@@ -469,6 +466,9 @@ choice BOARD_TYPE
     config BOARD_TYPE_SEEED_XIAO_ESP32S3_RESPEAKER_XVF3800
         bool "Seeed XIAO ESP32-S3 + ReSpeaker XVF3800 USB 4-Mic Array"
         depends on IDF_TARGET_ESP32S3
+    config BOARD_TYPE_SILVA_C3
+        bool "Silva C3"
+        depends on IDF_TARGET_ESP32C3
     config BOARD_TYPE_SPOTPEAR_ESP32_S3_1_28_BOX
         bool "Spotpear ESP32-S3 1.28 Box"
         depends on IDF_TARGET_ESP32S3
