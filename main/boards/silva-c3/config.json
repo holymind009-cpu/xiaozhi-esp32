@@ -1,4 +1,5 @@
 {
+    "type": "silva-c3",
     "target": "esp32c3",
     "builds": [
         {
