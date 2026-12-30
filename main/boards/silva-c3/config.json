@@ -1,0 +1,10 @@
+{
+    "manufacturer": "silva",
+    "type": "silva-c3",
+    "builds": [
+        {
+            "name": "silva-c3",
+            "target": "esp32c3"
+        }
+    ]
+}
