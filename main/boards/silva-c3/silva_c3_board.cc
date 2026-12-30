@@ -108,7 +108,7 @@ private:
 
         ESP_LOGD(TAG, "Install LCD driver");
         gc9a01_vendor_config_t gc9107_vendor_config = {
-            .init_cmds = gc9107_lcd_init_cmds,
+            .init_cmds = (const gc9a01_lcd_init_cmd_t*)gc9107_lcd_init_cmds,
             .init_cmds_size = sizeof(gc9107_lcd_init_cmds) / sizeof(gc9a01_lcd_init_cmd_t),
         };
         esp_lcd_panel_dev_config_t panel_config = {};
